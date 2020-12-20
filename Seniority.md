@@ -22,7 +22,7 @@ User point activity can be viewed by those with administrative roles. Users can 
 
 * **Automation:** To have the role additional/removal process be automated, use `^seniority config toggleautogrant`. You can also use this command to disable automation for manual role management through `^seniority grant` (discussed in the "Managing Users" section below). You should also set up an announcement channel through `^seniority config announcechannel <channel>`; it will be useful as you will be able to see a record of the role changes made automatically by Seniority.
 
-* To view your Server's seniority configurations, use `^seniority printconfig`.
+* To view your server's Seniority configurations, use `^seniority printconfig`.
 
 ### Managing Users
 
